@@ -1,0 +1,191 @@
+{
+  "A": {
+    "P1": [
+      { "station": "Triage", "duration": 5 },
+      { "station": "Lab", "duration": 12 },
+      { "station": "Physician", "duration": 15 },
+      { "station": "Discharge", "duration": 5 }
+    ],
+    "P2": [
+      { "station": "Registration", "duration": 4 },
+      { "station": "Xray", "duration": 10 },
+      { "station": "Physician", "duration": 20 },
+      { "station": "Observation", "duration": 30 }
+    ],
+    "P3": [
+      { "station": "Triage", "duration": 6},
+      { "station": "Physician", "duration": 18 },
+      { "station": "Lab", "duration": 8 },
+      { "station": "Discharge", "duration": 4}
+    ]
+  },
+  "B": {
+    "P1": [
+      { "station": "Triage", "duration": 5 },
+      { "station": "Registration", "duration": 4 },
+      { "station": "Physician", "duration": 15 },
+      { "station": "Discharge", "duration": 5 }
+    ],
+    "P2": [
+      { "station": "Triage", "duration": 6 },
+      { "station": "Lab", "duration": 10 },
+      { "station": "Physician", "duration": 12 },
+      { "station": "Discharge", "duration": 4 }
+    ],
+    "P3": [
+        { "station": "Registration", "duration": 3 },
+        { "station": "Xray", "duration": 15 },
+        { "station": "Physician", "duration": 20 },
+        { "station": "Observation", "duration": 30 }
+    ],
+    "P4": [
+        { "station": "Triage", "duration": 4 },
+        { "station": "Physician", "duration": 10 },
+        { "station": "Lab", "duration": 8 },
+        { "station": "Physician", "duration": 6 },
+        { "station": "Discharge", "duration": 3 }
+    ],
+    "P5": [
+        { "station": "Triage", "duration": 7 },
+        { "station": "Registration", "duration": 5 },
+        { "station": "Xray", "duration": 12 },
+        { "station": "Observation", "duration": 20 }
+    ],
+    "P6": [
+        { "station": "Registration", "duration": 4 },
+        { "station": "Triage", "duration": 5 },
+        { "station": "Lab", "duration": 15 },
+        { "station": "Physician", "duration": 18 },
+        { "station": "Observation", "duration": 25 }
+    ],
+    "P7": [
+        { "station": "Triage", "duration": 3 },
+        { "station": "Physician", "duration": 8 },
+        { "station": "Discharge", "duration": 4 }
+    ],
+    "P8": [
+        { "station": "Triage", "duration": 5 },
+        { "station": "Xray", "duration": 10 },
+        { "station": "Lab", "duration": 9 },
+        { "station": "Physician", "duration": 14 },
+        { "station": "Discharge", "duration": 6 }
+    ]
+  },
+  "C": {
+    "P1": [
+        { "station": "Triage", "duration": 5 },
+        { "station": "Registration", "duration": 4 },
+        { "station": "Lab", "duration": 16 },
+        { "station": "Physician", "duration": 20 },
+        { "station": "Discharge", "duration": 5 }
+    ],
+    "P2": [
+        { "station": "Triage", "duration": 5 },
+        { "station": "Registration", "duration": 5 },
+        { "station": "Physician", "duration": 13 },
+        { "station": "Discharge", "duration": 3 }
+    ],
+    "P3": [
+        { "station": "Triage", "duration": 5 },
+        { "station": "Registration", "duration": 5 },
+        { "station": "Physician", "duration": 11 },
+        { "station": "Lab", "duration": 8 },
+        { "station": "Physician", "duration": 5 },
+        { "station": "Observation", "duration": 26 }
+    ],
+    "P4": [
+        { "station": "Triage", "duration": 6 },
+        { "station": "Registration", "duration": 4 },
+        { "station": "Physician", "duration": 14 },
+        { "station": "Xray", "duration": 13 },
+        { "station": "Lab", "duration": 10 },
+        { "station": "Physician", "duration": 8 },
+        { "station": "Discharge", "duration": 3 }
+    ],
+    "P5": [
+        { "station": "Triage", "duration": 7 },
+        { "station": "Registration", "duration": 5 },
+        { "station": "Physician", "duration": 20 },
+        { "station": "Xray", "duration": 14 },
+        { "station": "Lab", "duration": 11 },
+        { "station": "Physician", "duration": 7 },
+        { "station": "Observation", "duration": 27 }
+    ],
+    "P6": [
+        { "station": "Registration", "duration": 3 },
+        { "station": "Triage", "duration": 3 },
+        { "station": "Xray", "duration": 15 },
+        { "station": "Lab", "duration": 11 },
+        { "station": "Physician", "duration": 18 },
+        { "station": "Discharge", "duration": 3 }
+    ],
+    "P7": [
+        { "station": "Triage", "duration": 6 },
+        { "station": "Physician", "duration": 11 },
+        { "station": "Lab", "duration": 10 },
+        { "station": "Xray", "duration": 13 },
+        { "station": "Physician", "duration": 7 },
+        { "station": "Discharge", "duration": 6 }
+    ],
+    "P8": [
+        { "station": "Registration", "duration": 5 },
+        { "station": "Lab", "duration": 8 },
+        { "station": "Physician", "duration": 13 },
+        { "station": "Discharge", "duration": 4 }
+    ],
+    "P9": [
+        { "station": "Registration", "duration": 7 },
+        { "station": "Xray", "duration": 10 },
+        { "station": "Physician", "duration": 13 },
+        { "station": "Discharge", "duration": 4 }
+    ],
+    "P10": [
+        { "station": "Registration", "duration": 7 },
+        { "station": "Triage", "duration": 4 },
+        { "station": "Xray", "duration": 11 },
+        { "station": "Physician", "duration": 20 },
+        { "station": "Discharge", "duration": 3 }
+    ],
+    "P11": [
+        { "station": "Registration", "duration": 3 },
+        { "station": "Triage", "duration": 5 },
+        { "station": "Xray", "duration": 15 },
+        { "station": "Lab", "duration": 8 },
+        { "station": "Physician", "duration": 9 },
+        { "station": "Observation", "duration": 30 }
+    ],
+    "P12": [
+        { "station": "Triage", "duration": 6 },
+        { "station": "Physician", "duration": 18 },
+        { "station": "Lab", "duration": 14 },
+        { "station": "Physician", "duration": 8 },
+        { "station": "Discharge", "duration": 3 }
+    ],
+    "P13": [
+        { "station": "Registration", "duration": 3 },
+        { "station": "Triage", "duration": 6 },
+        { "station": "Lab", "duration": 8 },
+        { "station": "Xray", "duration": 12 },
+        { "station": "Physician", "duration": 20 },
+        { "station": "Discharge", "duration": 6 }
+    ],
+    "P14": [
+        { "station": "Triage", "duration": 6 },
+        { "station": "Registration", "duration": 5 },
+        { "station": "Xray", "duration": 13 },
+        { "station": "Lab", "duration": 8 },
+        { "station": "Physician", "duration": 19 },
+        { "station": "Discharge", "duration": 5 }
+    ],
+    "P15": [
+        { "station": "Registration", "duration": 5 },
+        { "station": "Triage", "duration": 3 },
+        { "station": "Physician", "duration": 13 },
+        { "station": "Xray", "duration": 14 },
+        { "station": "Lab", "duration": 8 },
+        { "station": "Physician", "duration": 5 },
+        { "station": "Discharge", "duration": 6 }
+    ]
+    }
+}
+
